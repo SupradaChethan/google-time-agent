@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(adk --help:*)",
+      "Bash(pip show:*)",
+      "Bash(adk web --help:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
